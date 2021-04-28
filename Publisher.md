@@ -1,3 +1,5 @@
+# About
+
 The publisher it's quite simple, you create a PublisherMessage instance, where you'll be able
 to configure some fields, they are:
 * **Message:** The object that you want to send via message bus;
