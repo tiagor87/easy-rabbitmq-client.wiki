@@ -21,3 +21,88 @@ Every **message** created, automatically has some headers, they are:
 
 [[images/publisher-flow.svg|Publishing flow]]
 
+# How to use
+
+You'll be able to publish a single message or multiple messages at once.
+
+## Single message
+
+There are two ways to publish a message.
+
+### First way
+
+```c#
+IPublisher publisher = services.GetService<IPublisher>();
+
+var message = publisher
+    .NewMessage()
+    .WithSerializer(serializer)
+    .WithCorrelationId(correlationId)
+    .WithRouting("exchangeName", "routingKey")
+    .Build();
+
+await message.PublishAsync(cancellationToken);
+```
+
+### Second way
+
+```c#
+IPublisher publisher = services.GetService<IPublisher>();
+
+var message = publisher
+    .NewMessage()
+    .WithSerializer(serializer)
+    .WithCorrelationId(correlationId)
+    .WithRouting("exchangeName", "routingKey")
+    .Build();
+
+await publisher.PublishAsync(message, cancellationToken);
+```
+
+## Multiple messages at once
+
+### First way
+
+```c#
+IPublisher publisher = services.GetService<IPublisher>();
+
+var message1 = publisher
+    .NewMessage()
+    .WithSerializer(serializer)
+    .WithCorrelationId(correlationId)
+    .WithRouting("exchangeName", "routingKey")
+    .Build();
+    
+ var message2 = publisher
+    .NewMessage()
+    .WithSerializer(serializer)
+    .WithCorrelationId(correlationId)
+    .WithRouting("exchangeName", "routingKey")
+    .Build();
+
+var batch = _publisher.NewBatching(message1, message2);
+await batch.PublishAsync(cancellationToken);
+```
+
+### Second way
+
+```c#
+IPublisher publisher = services.GetService<IPublisher>();
+
+var message1 = publisher
+    .NewMessage()
+    .WithSerializer(serializer)
+    .WithCorrelationId(correlationId)
+    .WithRouting("exchangeName", "routingKey")
+    .Build();
+    
+ var message2 = publisher
+    .NewMessage()
+    .WithSerializer(serializer)
+    .WithCorrelationId(correlationId)
+    .WithRouting("exchangeName", "routingKey")
+    .Build();
+
+var batch = _publisher.NewBatching(message1, message2);
+await publisher.PublishAsync(batch, cancellationToken);
+```
