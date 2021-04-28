@@ -6,6 +6,6 @@ EasyRabbitMq.Client is an attempt to improve the resilience in the use of Rabbit
 
 The library has only two implementations by now. They are:
 
-* **[Publisher](Publisher.md):** you'll be able to send messages to RabbitMQ.
-* **[Subscriber](Subscriber.md):** you'll be able to listening to some Queue on RabbitMQ.
+* **[Publisher](https://github.com/tiagor87/easy-rabbitmq-client/wiki/Publisher):** you'll be able to send messages to RabbitMQ.
+* **[Subscriber](https://github.com/tiagor87/easy-rabbitmq-client/wiki/Subscriber):** you'll be able to listening to some Queue on RabbitMQ.
 
