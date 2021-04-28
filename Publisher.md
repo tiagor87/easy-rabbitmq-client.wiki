@@ -15,7 +15,7 @@ Every **message** created, automatically has some headers, they are:
 * **CreatedAt:** Date and time when message was created;
 * **PublishedAt:** Date and time when message was published;
 
-## Flow
+# Flow
 
 [[images/publisher-flow.svg|Publishing flow]]
 
