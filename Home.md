@@ -6,6 +6,16 @@ EasyRabbitMq.Client is an attempt to improve the resilience in the use of Rabbit
 
 The library has only two implementations by now. They are:
 
-* **[Publisher](https://github.com/tiagor87/easy-rabbitmq-client/wiki/Publisher):** you'll be able to send messages to RabbitMQ.
+* **[Publisher](https://github.com/tiagor87/easy-rabbitmq-client/wiki/Publisher):** you'll be able to send messages to RabbitMQ;
 * **[Subscriber](https://github.com/tiagor87/easy-rabbitmq-client/wiki/Subscriber):** you'll be able to listening to some Queue on RabbitMQ.
+
+# Features
+
+* **[Connection resilience](https://github.com/tiagor87/easy-rabbitmq-client/wiki/Resilience):** RabbitMQ connection is resilient, as is the channel;
+* **[Observable](https://github.com/tiagor87/easy-rabbitmq-client/wiki/Observable):** you'll be able to observe any change in the processing;
+* **[Retry](https://github.com/tiagor87/easy-rabbitmq-client/wiki/Retry):** you'll be able to synchronous retry any failure;
+* **[Behavior](https://github.com/tiagor87/easy-rabbitmq-client/wiki/Behavior):** you'll be able to customize the processing pipeline;
+
+
+
 
