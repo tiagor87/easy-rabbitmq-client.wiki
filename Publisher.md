@@ -80,7 +80,7 @@ var message1 = publisher
     .WithRouting("exchangeName", "routingKey")
     .Build();
 
-var batch = _publisher.NewBatching(message1, message2);
+var batch = publisher.NewBatching(message1, message2);
 await batch.PublishAsync(cancellationToken);
 ```
 
@@ -103,6 +103,6 @@ var message1 = publisher
     .WithRouting("exchangeName", "routingKey")
     .Build();
 
-var batch = _publisher.NewBatching(message1, message2);
+var batch = publisher.NewBatching(message1, message2);
 await publisher.PublishAsync(batch, cancellationToken);
 ```
