@@ -8,7 +8,7 @@ to configure some fields, they are:
 * **Serializer:** A object responsable to serialize **message** to bytes;
 * **Routing:** The route where the **message** should be published;
 
-*Besides these properties, you will be able to add custom data via headers;
+>Besides these properties, you will be able to add custom data via headers;
 
 Every **message** created, automatically has some headers, they are:
 * **ExchangeName:** Exchange used on publishing;
